@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101a35">
+  <title>AIONOS Secret Santa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <div class="topline"><span class="spark">✦</span> AIONOS INDIA PVT LTD <span class="spark">✦</span></div>
+    <section class="hero">
+      <div class="eyebrow">THE FESTIVE EXCHANGE</div>
+      <h1>Secret <span>Santa</span></h1>
+      <p class="intro">A little surprise. A lot of festive cheer.</p>
+      <div class="budget">GIFT BUDGET <strong>₹300</strong></div>
+    </section>
+
+    <section class="panel" id="selectPanel">
+      <div class="step">01 <span>— YOUR TURN</span></div>
+      <h2>Choose your name</h2>
+      <p class="muted">Select your name below to find out who you're gifting.</p>
+      <label for="personSelect">YOUR NAME</label>
+      <select id="personSelect">
+        <option value="">Select your name</option>
+      </select>
+      <button id="continueBtn" class="primary" disabled>Reveal my Secret Santa <span>→</span></button>
+      <p class="privacy-note">Please keep your recipient a secret!</p>
+    </section>
+
+    <section class="panel reveal-panel hidden" id="revealPanel">
+      <div class="step">02 <span>— THE REVEAL</span></div>
+      <h2>Your Secret Santa mission</h2>
+      <p class="muted" id="greeting">Your surprise is waiting underneath…</p>
+      <div class="scratch-wrap">
+        <div class="under-card">
+          <div class="gift-icon">🎁</div>
+          <div class="recipient-label">YOU ARE GIFTING</div>
+          <div class="recipient" id="recipientName"></div>
+          <div class="tiny">Make their day magical ✨</div>
+        </div>
+        <canvas id="scratchCanvas" aria-label="Scratch to reveal your Secret Santa recipient"></canvas>
+        <div class="scratch-hint" id="scratchHint">✦ Scratch here to reveal ✦</div>
+      </div>
+      <div class="revealed-note hidden" id="revealedNote">🎄 Your Secret Santa recipient is revealed!</div>
+      <button id="backBtn" class="secondary">← Back to name selection</button>
+    </section>
+
+    <footer>Made for the AIONOS team <span>♥</span></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
