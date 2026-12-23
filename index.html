@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101b2d">
+  <meta name="description" content="AIONOS India Pvt Ltd Secret Santa gift exchange.">
+  <title>AIONOS Secret Santa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <main class="page-shell">
+    <header class="brand"><span class="brand-star">✦</span><span>AIONOS INDIA PVT LTD</span><span class="brand-star">✦</span></header>
+    <section class="hero">
+      <p class="eyebrow">THE FESTIVE EXCHANGE</p>
+      <h1>Secret <span>Santa</span></h1>
+      <p class="subtitle">A little surprise. A lot of festive cheer.</p>
+      <div class="budget"><span>🎁</span><span><small>GIFT BUDGET</small><strong>₹300</strong></span></div>
+    </section>
+
+    <section id="selectPanel" class="panel">
+      <div class="step">01 <span>— YOUR TURN</span></div>
+      <h2>Choose your name</h2>
+      <p class="panel-copy">Select your name below to find out who you're gifting.</p>
+      <label for="personSelect">YOUR NAME</label>
+      <select id="personSelect"><option value="">Select your name</option></select>
+      <button id="continueBtn" class="primary-button" type="button" disabled>Reveal my Secret Santa <span>→</span></button>
+      <p class="privacy-note">Please keep your recipient a secret! 🤫</p>
+    </section>
+
+    <section id="revealPanel" class="panel hidden">
+      <div class="step">02 <span>— THE REVEAL</span></div>
+      <h2>Your Secret Santa mission</h2>
+      <p id="greeting" class="panel-copy">Your surprise is waiting underneath…</p>
+      <div class="gift-card">
+        <div class="gift-emoji">🎁</div>
+        <p class="recipient-label">YOU ARE GIFTING</p>
+        <h3 id="recipientName">Your recipient</h3>
+        <p class="gift-message">Make their day magical ✨</p>
+        <div class="scratch-wrap">
+          <div class="scratch-underlay"><span>🎄</span><strong>Your Secret Santa recipient is revealed!</strong></div>
+          <canvas id="scratchCanvas" aria-label="Scratch the gift card to reveal your recipient"></canvas>
+        </div>
+        <p id="scratchHint" class="scratch-hint">✦ Scratch here to reveal ✦</p>
+        <p id="revealedNote" class="revealed-note hidden">🎄 Your Secret Santa recipient is revealed!</p>
+      </div>
+      <button id="backBtn" class="back-button" type="button">← Back to name selection</button>
+    </section>
+    <footer>Made for the AIONOS team <span>♥</span></footer>
+  </main>
+</body>
+</html>
